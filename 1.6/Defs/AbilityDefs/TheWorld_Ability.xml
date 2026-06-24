@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef>
+    <defName>TheWorld</defName>
+    <label>TheWorld</label>
+    <description>Stop time for five seconds. The caster alone may continue to act.</description>
+    <iconPath>Abilities/TheWorld</iconPath>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <targetRequired>false</targetRequired>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>0</range>
+      <targetParams>
+        <canTargetSelf>true</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="TheWorld.CompProperties_AbilityEffect_TheWorld">
+        <durationSeconds>5</durationSeconds>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

@@ -1,0 +1,12 @@
+C:\Users\15858\Documents\Codex\2026-06-24\c-users-15858-rwshader-assets-shaders\work\TheWorld\1.6\Assemblies\TheWorld.dll
+C:\Users\15858\Documents\Codex\2026-06-24\c-users-15858-rwshader-assets-shaders\work\TheWorld\1.6\Assemblies\TheWorld.pdb
+C:\Users\15858\Documents\Codex\2026-06-24\c-users-15858-rwshader-assets-shaders\work\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.csproj.AssemblyReference.cache
+C:\Users\15858\Documents\Codex\2026-06-24\c-users-15858-rwshader-assets-shaders\work\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.csproj.CoreCompileInputs.cache
+C:\Users\15858\Documents\Codex\2026-06-24\c-users-15858-rwshader-assets-shaders\work\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.dll
+C:\Users\15858\Documents\Codex\2026-06-24\c-users-15858-rwshader-assets-shaders\work\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.pdb
+C:\Users\15858\OneDrive\Documents\Sundry\RimworldMod\TheWorld\1.6\Assemblies\TheWorld.dll
+C:\Users\15858\OneDrive\Documents\Sundry\RimworldMod\TheWorld\1.6\Assemblies\TheWorld.pdb
+C:\Users\15858\OneDrive\Documents\Sundry\RimworldMod\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.csproj.AssemblyReference.cache
+C:\Users\15858\OneDrive\Documents\Sundry\RimworldMod\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.csproj.CoreCompileInputs.cache
+C:\Users\15858\OneDrive\Documents\Sundry\RimworldMod\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.dll
+C:\Users\15858\OneDrive\Documents\Sundry\RimworldMod\TheWorld\Source\TheWorld\TheWorld\obj\Release\TheWorld.pdb

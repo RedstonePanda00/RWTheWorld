@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef>
+    <defName>TW_ManInBlack</defName>
+    <label>man in black</label>
+    <labelMale>man in black</labelMale>
+    <labelFemale>man in black</labelFemale>
+    <labelPlural>men in black</labelPlural>
+    <race>Human</race>
+    <defaultFactionDef>OutlanderCivil</defaultFactionDef>
+    <fixedGender>Male</fixedGender>
+    <forcedHairColor>(1, 0.86, 0.05)</forcedHairColor>
+    <abilities>
+      <li>TheWorld</li>
+    </abilities>
+    <forcedTraits>
+      <Tough>0</Tough>
+    </forcedTraits>
+    <xenotypeSet MayRequire="Ludeon.RimWorld.Biotech">
+      <xenotypeChances>
+        <Sanguophage>999</Sanguophage>
+      </xenotypeChances>
+    </xenotypeSet>
+    <useFactionXenotypes MayRequire="Ludeon.RimWorld.Biotech">false</useFactionXenotypes>
+    <apparelColor>(0.2, 0.2, 0.2)</apparelColor>
+    <apparelRequired>
+      <li>Apparel_CollarShirt</li>
+      <li>Apparel_Pants</li>
+      <li>Apparel_Duster</li>
+      <li>Apparel_FlakVest</li>
+      <li>Apparel_CowboyHat</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>IndustrialBasic</li>
+      <li>IndustrialAdvanced</li>
+    </apparelTags>
+    <backstoryCryptosleepCommonality>0.05</backstoryCryptosleepCommonality>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>Offworld</li>
+          <li>Outlander</li>
+          <li>Outsider</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <chemicalAddictionChance>0.05</chemicalAddictionChance>
+    <combatPower>55</combatPower>
+    <favoriteColor MayRequire="Ludeon.RimWorld.Ideology">Black</favoriteColor>
+    <gearHealthRange>1~1</gearHealthRange>
+    <humanPregnancyChance>0</humanPregnancyChance>
+    <ignoreIdeoApparelColors>true</ignoreIdeoApparelColors>
+    <initialResistanceRange>0~2</initialResistanceRange>
+    <initialWillRange>0~0</initialWillRange>
+    <inventoryOptions>
+      <subOptionsChooseOne>
+        <li>
+          <thingDef>MedicineIndustrial</thingDef>
+          <countRange>5</countRange>
+        </li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+    <invNutrition>10</invNutrition>
+    <isFighter>true</isFighter>
+    <itemQuality>Good</itemQuality>
+    <maxGenerationAge>55</maxGenerationAge>
+    <minGenerationAge>20</minGenerationAge>
+    <requiredWorkTags>
+      <li>Violent</li>
+      <li>Caring</li>
+    </requiredWorkTags>
+    <skills>
+      <li>
+        <skill>Shooting</skill>
+        <range>8~16</range>
+      </li>
+    </skills>
+    <weaponMoney>500~500</weaponMoney>
+    <weaponTags>
+      <li>Revolver</li>
+    </weaponTags>
+  </PawnKindDef>
+</Defs>
